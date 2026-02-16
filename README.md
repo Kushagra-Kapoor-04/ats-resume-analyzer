@@ -72,7 +72,7 @@ ats-analyzer/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/ats-analyzer.git
+git clone https://github.com/Kushagra-Kapoor-04/ats-resume-analyzer.git
 cd ats-analyzer
 ```
 
@@ -150,4 +150,4 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 🙋 Author
 
-Built by **Kusha** — [GitHub](https://github.com/<your-username>)
+Built by **Kusha** — [GitHub](https://github.com/Kushagra-Kapoor-04)
