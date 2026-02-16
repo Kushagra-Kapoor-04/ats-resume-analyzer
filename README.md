@@ -136,18 +136,3 @@ The app will be available at **http://localhost:5173**.
 
 ---
 
-## 📸 Screenshots
-
-> Upload screenshots of your app here after running it locally.
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
-## 🙋 Author
-
-Built by **Kusha** — [GitHub](https://github.com/Kushagra-Kapoor-04)
