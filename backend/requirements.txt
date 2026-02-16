@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+nltk
+scikit-learn
+sentence-transformers
+pdfplumber
+python-docx
+python-multipart
+numpy
+torch
+muppy
+reportlab

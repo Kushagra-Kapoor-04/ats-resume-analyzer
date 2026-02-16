@@ -1,0 +1,45 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Trained models (regenerated on first run)
+backend/models/
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized
+*.pyc
+
+# ── Node / Frontend ──
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Lock files (optional — uncomment if you want to track them)
+# frontend/package-lock.json
+
+# ── Misc ──
+*.log
+*.tmp
+.env
